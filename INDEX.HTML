@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Wealth Academy - Founding Member Beta | Master AI & Build Multiple Income Streams</title>
+    <meta name="description" content="Join Ultra Wealth Academy's founding cohort. Master AI, build 7 income streams, and create your freedom business in 90 days. Limited to 50 founding members at $997.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ultra Wealth Academy - Build Multiple Income Streams with AI">
+    <meta property="og:description" content="Join the founding cohort. Master AI + 7 income streams in 90 days. Only 50 founding member spots at $997.">
+    <meta property="og:url" content="https://ultrawealthacademy.com">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ultrawealthacademy.com/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ultra Wealth Academy - Master AI & Build Wealth">
+    <meta name="twitter:description" content="Join the founding cohort. Limited to 50 members at $997.">
+    
+    <!-- Favicon (add later) -->
+    <!-- <link rel="icon" type="image/png" href="/favicon.png"> -->
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .countdown-timer {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+        
+        .countdown-item {
+            text-align: center;
+        }
+        
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            min-width: 80px;
+        }
+        
+        .countdown-label {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    
+    <!-- Sticky CTA Bar -->
+    <div id="sticky-cta" class="fixed bottom-0 left-0 right-0 gradient-bg p-4 shadow-2xl z-50 hidden">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <div>
+                <p class="font-bold text-lg">Founding Member Beta - $997</p>
+                <p class="text-sm opacity-90"><span id="spots-remaining-sticky">50</span> spots remaining</p>
+            </div>
+            <a href="#enroll" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+                CLAIM YOUR SPOT →
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center px-4 py-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Brand Name Above Pre-headline -->
+            <div class="mb-4">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-wider opacity-90">ULTRA WEALTH ACADEMY</h2>
+                <p class="text-sm md:text-base opacity-75 mt-1">Master AI. Build Wealth. Create Freedom.</p>
+            </div>
+            
+            <!-- Pre-headline -->
+            <div class="inline-block bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full mb-6 animate-pulse">
+                <p class="text-sm font-semibold">🚀 LIMITED BETA LAUNCH - FIRST 50 STUDENTS ONLY</p>
+            </div>
+            
+            <!-- Main Headline -->
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                Master AI & Multiple Income Streams to Build Your
+                <span class="block mt-2">$10K-$50K/Month Freedom Business</span>
+            </h1>
+            
+            <!-- Subheadline -->
+            <p class="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto">
+                Join the founding cohort of <strong>Ultra Wealth Academy</strong> and get lifetime access to our revolutionary Freedom University program for just <span class="font-bold text-yellow-300">$997</span> <span class="line-through opacity-60">$2,997</span> (83% off)
+            </p>
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-timer mb-8">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">00</div>
+                    <div class="countdown-label">DAYS</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">00</div>
+                    <div class="countdown-label">HOURS</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">00</div>
+                    <div class="countdown-label">MINUTES</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">00</div>
+                    <div class="countdown-label">SECONDS</div>
+                </div>
+            </div>
+            
+            <!-- CTA Button -->
+            <a href="#enroll" class="inline-block bg-white text-purple-600 px-12 py-5 rounded-lg text-xl font-bold hover:bg-gray-100 transition transform hover:scale-105 shadow-2xl mb-6">
+                CLAIM YOUR FOUNDING MEMBER SPOT - $997 →
+            </a>
+            
+            <!-- Spots Remaining -->
+            <p class="text-lg">
+                <span class="font-bold text-yellow-300" id="spots-remaining">50</span> of 50 Founding Member Spots Remaining
+            </p>
+            
+            <!-- Trust Bar -->
+            <div class="mt-12 pt-12 border-t border-white/20">
+                <p class="text-sm opacity-80 mb-4">AS FEATURED IN:</p>
+                <div class="flex flex-wrap justify-center gap-8 opacity-60">
+                    <!-- Add your credentials, press mentions, etc -->
+                    <p>25+ Years Experience</p>
+                    <p>IATSE Local 631</p>
+                    <p>Multiple 6-7 Figure Businesses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="bg-gray-800 py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-center">
+                You're Smarter Than Your Bank Account Shows
+            </h2>
+            
+            <div class="text-lg space-y-6 text-gray-300">
+                <p>You're working hard. You're capable. You know you should be making more money.</p>
+                
+                <p class="font-semibold text-xl text-white">But you're stuck because:</p>
+                
+                <div class="grid md:grid-cols-2 gap-4 my-8">
+                    <div class="bg-red-900/20 border border-red-500/30 p-6 rounded-lg">
+                        <p class="font-semibold text-red-300">❌ You're trading time for money</p>
+                        <p class="text-sm mt-2">(and there's only 24 hours in a day)</p>
+                    </div>
+                    <div class="bg-red-900/20 border border-red-500/30 p-6 rounded-lg">
+                        <p class="font-semibold text-red-300">❌ You have ONE income stream</p>
+                        <p class="text-sm mt-2">(your job - terrifyingly fragile)</p>
+                    </div>
+                    <div class="bg-red-900/20 border border-red-500/30 p-6 rounded-lg">
+                        <p class="font-semibold text-red-300">❌ You don't know how to use AI</p>
+                        <p class="text-sm mt-2">(competing with outdated skills)</p>
+                    </div>
+                    <div class="bg-red-900/20 border border-red-500/30 p-6 rounded-lg">
+                        <p class="font-semibold text-red-300">❌ You're overwhelmed by options</p>
+                        <p class="text-sm mt-2">(crypto? real estate? online business?)</p>
+                    </div>
+                </div>
+                
+                <div class="bg-yellow-900/20 border-l-4 border-yellow-500 p-6 my-8">
+                    <p class="font-bold text-xl text-yellow-300 mb-2">The brutal truth?</p>
+                    <p>Without multiple income streams, you're one layoff away from financial disaster.</p>
+                    <p>Without AI skills, you're competing with people who work 10x faster than you.</p>
+                    <p>Without a SYSTEM, you'll keep jumping from opportunity to opportunity making no real progress.</p>
+                </div>
+                
+                <p class="text-2xl font-bold text-white text-center">Sound familiar?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="bg-gray-900 py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">
+                Introducing: <span class="gradient-text">Ultra Wealth Academy</span>
+            </h2>
+            
+            <p class="text-xl mb-12 text-gray-300">
+                The first and only comprehensive academy that combines:
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <div class="bg-gradient-to-br from-blue-600 to-blue-800 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-3">Traditional Wealth Building</h3>
+                    <p class="text-blue-100">7 income streams, investment mastery, business systems</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-600 to-purple-800 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold mb-3">AI Leverage</h3>
+                    <p class="text-purple-100">500+ prompts, workflow automation, 10x productivity</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-600 to-green-800 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-3">Implementation Focus</h3>
+                    <p class="text-green-100">Sprints, accountability, real results</p>
+                </div>
+            </div>
+            
+            <p class="text-2xl font-bold mt-12">
+                This isn't another course. <span class="gradient-text">This is your complete academy for wealth.</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section class="bg-gray-800 py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-center">
+                Founding Member Package
+            </h2>
+            <p class="text-center text-2xl text-purple-400 mb-12">($10,000+ Value for $997)</p>
+            
+            <!-- Pillar 2 -->
+            <div class="bg-gray-900 rounded-xl p-8 mb-8 border border-emerald-500/30">
+                <div class="flex items-start gap-4 mb-4">
+                    <div class="text-4xl">💰</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-emerald-400">PILLAR 2: EARNING SYSTEMS</h3>
+                        <p class="text-gray-400">$2,997 Value • 60-Hour Certification</p>
+                    </div>
+                </div>
+                
+                <p class="mb-6 text-gray-300">Complete system for building 7 income streams:</p>
+                
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 201: The Monetization Matrix</p>
+                            <p class="text-sm text-gray-400">Asset inventory & value engineering</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 202: Offer Creation Mastery</p>
+                            <p class="text-sm text-gray-400">Irresistible offers & premium pricing</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 203: Sales & Conversion</p>
+                            <p class="text-sm text-gray-400">High-ticket closing techniques</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 204: Marketing That Prints Money</p>
+                            <p class="text-sm text-gray-400">Content-to-cash pipeline</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 205: Scaling Systems</p>
+                            <p class="text-sm text-gray-400">Team building & automation</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 206: 7-Stream Income Builder</p>
+                            <p class="text-sm text-gray-400">Complete roadmap for all 7 streams</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-emerald-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 207: High-Income Skills</p>
+                            <p class="text-sm text-gray-400">Master $100-500/hour skills</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-6 bg-emerald-900/20 p-4 rounded-lg">
+                    <p class="font-bold text-emerald-300">What You'll Build:</p>
+                    <ul class="mt-2 space-y-1 text-sm">
+                        <li>• First $1,000-$5,000/month additional income (30 days)</li>
+                        <li>• Complete business system with SOPs (60 days)</li>
+                        <li>• 3-5 income streams flowing (Month 6)</li>
+                        <li>• Clear path to $10K-$30K/month (Month 12)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Pillar 3 -->
+            <div class="bg-gray-900 rounded-xl p-8 mb-8 border border-purple-500/30">
+                <div class="flex items-start gap-4 mb-4">
+                    <div class="text-4xl">🤖</div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-purple-400">PILLAR 3: PROMPTING EXCELLENCE</h3>
+                        <p class="text-gray-400">$3,997 Value • 40-Hour AI Mastery</p>
+                    </div>
+                </div>
+                
+                <p class="mb-6 text-gray-300">Master AI to 10x your productivity and create $50K+ in value:</p>
+                
+                <div class="grid md:grid-cols-2 gap-4 mb-6">
+                    <div class="flex items-start gap-3">
+                        <span class="text-purple-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 301: Prompt Engineering</p>
+                            <p class="text-sm text-gray-400">Perfect prompts every time</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-purple-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 302: Advanced Techniques</p>
+                            <p class="text-sm text-gray-400">Prompt chaining & automation</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-purple-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 303: Prompt Libraries</p>
+                            <p class="text-sm text-gray-400">500+ battle-tested prompts</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-purple-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 304: AI Workflow Integration</p>
+                            <p class="text-sm text-gray-400">Automate 80% of work</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-purple-400 text-xl">✓</span>
+                        <div>
+                            <p class="font-semibold">Course 305: Monetizing AI Skills</p>
+                            <p class="text-sm text-gray-400">$5K-$50K/month AI services</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-purple-900/20 p-6 rounded-lg mb-4">
+                    <p class="font-bold text-xl text-purple-300 mb-3">PLUS: 500+ Professional Prompt Library ($997 Value)</p>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-sm">
+                        <p>• Business Operations (75)</p>
+                        <p>• Marketing & Sales (100)</p>
+                        <p>• Content Creation (75)</p>
+                        <p>• Technical & Dev (50)</p>
+                        <p>• Financial Analysis (50)</p>
+                        <p>• Personal Productivity (50)</p>
+                    </div>
+                </div>
+                
+                <div class="bg-purple-900/20 p-4 rounded-lg">
+                    <p class="font-bold text-purple-300">What You'll Master:</p>
+                    <ul class="mt-2 space-y-1 text-sm">
+                        <li>• Replace $50K-$200K in outsourcing costs</li>
+                        <li>• Build businesses 10x faster</li>
+                        <li>• Create and sell AI services</li>
+                        <li>• Automate 80% of repetitive work</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bonuses -->
+            <div class="bg-gradient-to-r from-yellow-900/20 to-orange-900/20 rounded-xl p-8 border border-yellow-500/30">
+                <h3 class="text-3xl font-bold mb-6 text-center">🎁 BETA-ONLY BONUSES ($3,500 Value)</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 bg-black/20 p-4 rounded-lg">
+                        <span class="text-2xl">🏆</span>
+                        <div>
+                            <p class="font-bold text-xl">Founding Member Lifetime Access ($2,000 value)</p>
+                            <p class="text-gray-300 mt-1">Get ALL future pillars FREE when they launch (Pillars 1, 4, 5, 6)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-black/20 p-4 rounded-lg">
+                        <span class="text-2xl">📞</span>
+                        <div>
+                            <p class="font-bold text-xl">6 Live Group Coaching Calls ($1,500 value)</p>
+                            <p class="text-gray-300 mt-1">Weekly Q&A with Steve personally - not available after beta</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-black/20 p-4 rounded-lg">
+                        <span class="text-2xl">💬</span>
+                        <div>
+                            <p class="font-bold text-xl">Private Beta Community (Priceless)</p>
+                            <p class="text-gray-300 mt-1">Slack workspace with direct access to Steve for quick questions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-black/20 p-4 rounded-lg">
+                        <span class="text-2xl">🎯</span>
+                        <div>
+                            <p class="font-bold text-xl">First 30-Day Sprint Included ($497 value)</p>
+                            <p class="text-gray-300 mt-1">"$1K in 30 Days" implementation sprint with daily AI coaching</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="bg-gray-900 py-20 px-4" id="enroll">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">Your Investment</h2>
+            
+            <!-- Value Breakdown Table -->
+            <div class="bg-gray-800 rounded-xl p-8 mb-8">
+                <table class="w-full text-left">
+                    <tbody class="divide-y divide-gray-700">
+                        <tr>
+                            <td class="py-3">Pillar 2: Earning Systems</td>
+                            <td class="py-3 text-right font-semibold">$2,997</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Pillar 3: Prompting Excellence</td>
+                            <td class="py-3 text-right font-semibold">$3,997</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">500+ Prompt Library</td>
+                            <td class="py-3 text-right font-semibold">$997</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Future Pillars (Lifetime Access)</td>
+                            <td class="py-3 text-right font-semibold">$2,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">6 Live Coaching Calls</td>
+                            <td class="py-3 text-right font-semibold">$1,500</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Beta Community Access</td>
+                            <td class="py-3 text-right font-semibold">$500</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">First Sprint Included</td>
+                            <td class="py-3 text-right font-semibold">$497</td>
+                        </tr>
+                        <tr class="border-t-2 border-purple-500">
+                            <td class="py-4 text-xl font-bold">TOTAL VALUE</td>
+                            <td class="py-4 text-right text-2xl font-bold text-purple-400">$12,488</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Pricing -->
+            <div class="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-12 mb-8 transform hover:scale-105 transition">
+                <p class="text-lg mb-2 opacity-90">Your Founding Member Investment:</p>
+                <div class="text-7xl font-black mb-4">$997</div>
+                <p class="text-xl mb-6">Or 6 Payments of $167/month</p>
+                <p class="text-2xl font-bold mb-8">That's 92% OFF Regular Pricing</p>
+                
+                <!-- Stripe Checkout Button -->
+                <button onclick="checkout()" class="bg-white text-purple-600 px-12 py-5 rounded-lg text-xl font-bold hover:bg-gray-100 transition transform hover:scale-105 shadow-2xl">
+                    ENROLL NOW - $997 →
+                </button>
+                
+                <p class="mt-6 text-sm opacity-80">✓ 90-Day Results Guarantee  •  ✓ Lifetime Access  •  ✓ Only 50 Spots</p>
+            </div>
+            
+            <p class="text-gray-400 text-sm">
+                Secure checkout powered by Stripe. 256-bit SSL encryption.
+            </p>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="bg-gray-800 py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <div class="text-6xl mb-4">🛡️</div>
+                <h2 class="text-4xl font-bold mb-4">Our "Results or We Work With You Free" Guarantee</h2>
+            </div>
+            
+            <div class="bg-gray-900 rounded-xl p-8 border-2 border-green-500">
+                <p class="text-xl mb-6">
+                    Enroll in the beta cohort. Complete Pillar 2 and Pillar 3. Implement the strategies.
+                </p>
+                
+                <p class="text-lg mb-6">
+                    If after 90 days you haven't:
+                </p>
+                
+                <ul class="space-y-3 mb-6 text-lg">
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400 text-xl">✓</span>
+                        <span>Built at least 1 new income stream generating minimum $500/month</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400 text-xl">✓</span>
+                        <span>Created AI-powered systems saving you 10+ hours/week</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400 text-xl">✓</span>
+                        <span>Developed skills worth $5,000+ in market value</span>
+                    </li>
+                </ul>
+                
+                <p class="text-xl font-bold text-green-400">
+                    ...show us your completed work and we'll personally coach you until you do.
+                </p>
+                
+                <p class="mt-4 text-gray-300">
+                    No questions asked. No time limit.
+                </p>
+                
+                <p class="mt-6 text-xl font-bold">
+                    We're invested in your success. This guarantee proves it.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-gray-900 py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Frequently Asked Questions</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">How long do I have access?</h3>
+                    <p class="text-gray-300">Lifetime. Plus, as a founding member, you get all future pillars FREE when they launch.</p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">When does the beta cohort start?</h3>
+                    <p class="text-gray-300">We start 2 weeks from enrollment close. This gives you time to prepare and ensures everyone starts together.</p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">What if I'm not "technical" enough for AI?</h3>
+                    <p class="text-gray-300">Perfect. We teach from zero. If you can copy and paste text, you can use AI prompts. No coding required.</p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">Can I get a refund?</h3>
+                    <p class="text-gray-300">No traditional refunds, but we offer something better: our "Results or We Coach You" guarantee. If you do the work and don't get results, we'll work with you personally until you do.</p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">What happens after the beta?</h3>
+                    <p class="text-gray-300">Price goes up to $2,997 for Pillars 2+3 only (no lifetime access to future pillars, no live coaching calls). Beta is the best deal you'll ever get.</p>
+                </div>
+                
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-3">Only 50 spots - what if I wait?</h3>
+                    <p class="text-gray-300">You'll either pay 3x more or miss out entirely. Beta closes when we hit 50 students.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="gradient-bg py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl font-bold mb-8">This Is Your Moment</h2>
+            
+            <p class="text-2xl mb-8">You have two paths ahead:</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-red-900/30 border-2 border-red-500 rounded-xl p-8">
+                    <p class="text-3xl mb-4">❌</p>
+                    <h3 class="text-2xl font-bold mb-4">Path 1</h3>
+                    <p>Close this page. Keep doing what you're doing. Hope things get better. Wonder "what if" a year from now.</p>
+                </div>
+                
+                <div class="bg-green-900/30 border-2 border-green-500 rounded-xl p-8">
+                    <p class="text-3xl mb-4">✅</p>
+                    <h3 class="text-2xl font-bold mb-4">Path 2</h3>
+                    <p>Take action. Join the founding cohort. Build income streams with AI. Create the freedom you deserve.</p>
+                </div>
+            </div>
+            
+            <p class="text-2xl font-bold mb-8">The difference? One decision. Right now.</p>
+            
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-8 mb-8">
+                <p class="text-3xl font-bold mb-4">
+                    <span id="final-spots-remaining">50</span> Founding Member Spots
+                </p>
+                <p class="text-xl mb-4">$997 (vs. $2,997 after beta)</p>
+                <p class="text-lg opacity-90">When we hit 50, this offer disappears forever</p>
+            </div>
+            
+            <button onclick="checkout()" class="bg-white text-purple-600 px-12 py-6 rounded-lg text-2xl font-bold hover:bg-gray-100 transition transform hover:scale-105 shadow-2xl mb-8">
+                CLAIM YOUR FOUNDING MEMBER SPOT - $997 →
+            </button>
+            
+            <div class="text-lg space-y-4 max-w-2xl mx-auto">
+                <p class="font-semibold">Still unsure? Here's what happens next:</p>
+                <ol class="text-left space-y-2">
+                    <li>1. Click the button above</li>
+                    <li>2. Enter your information (takes 2 minutes)</li>
+                    <li>3. Get instant access to beta prep materials</li>
+                    <li>4. Join us for kickoff in 2 weeks</li>
+                    <li>5. Start building your income streams and AI skills</li>
+                    <li>6. 90 days from now, your financial life looks completely different</li>
+                </ol>
+                
+                <p class="text-xl font-bold mt-8">The only risk is doing nothing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12 px-4">
+        <div class="max-w-6xl mx-auto text-center text-gray-400">
+            <p class="mb-4">© 2024 Ultra Wealth Academy. All rights reserved.</p>
+            <p class="text-sm">Contact: hello@ultrawealthacademy.com</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Countdown Timer (set to 7 days from now)
+        const launchDate = new Date();
+        launchDate.setDate(launchDate.getDate() + 7);
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = launchDate - now;
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+            
+            if (distance < 0) {
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+            }
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        // Spots Remaining Counter (fake for demo - connect to real backend)
+        let spotsRemaining = 50;
+        
+        function updateSpots() {
+            document.getElementById('spots-remaining').textContent = spotsRemaining;
+            document.getElementById('spots-remaining-sticky').textContent = spotsRemaining;
+            document.getElementById('final-spots-remaining').textContent = spotsRemaining;
+        }
+        
+        // Sticky CTA on scroll
+        window.addEventListener('scroll', function() {
+            const stickyCTA = document.getElementById('sticky-cta');
+            if (window.scrollY > 800) {
+                stickyCTA.classList.remove('hidden');
+            } else {
+                stickyCTA.classList.add('hidden');
+            }
+        });
+        
+        // Stripe Checkout Function
+        function checkout() {
+            // REPLACE WITH YOUR STRIPE PAYMENT LINK
+            window.location.href = 'https://buy.stripe.com/YOUR_PAYMENT_LINK';
+            
+            // OR integrate Stripe Checkout properly:
+            /*
+            const stripe = Stripe('YOUR_PUBLISHABLE_KEY');
+            stripe.redirectToCheckout({
+                lineItems: [{
+                    price: 'PRICE_ID_HERE',
+                    quantity: 1
+                }],
+                mode: 'payment',
+                successUrl: 'https://yourdomain.com/success',
+                cancelUrl: 'https://yourdomain.com/cancel',
+            });
+            */
+        }
+        
+        // Analytics (add your tracking code)
+        // Google Analytics, Facebook Pixel, etc.
+    </script>
+</body>
+</html>
